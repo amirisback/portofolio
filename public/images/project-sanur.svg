@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="Boutique Resort Teluk Sanur Bali">
+  <defs>
+    <linearGradient id="dawnSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ded5c6"/>
+      <stop offset="65%" stop-color="#f2e6d3"/>
+      <stop offset="100%" stop-color="#faeed8"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9ca6a3"/>
+      <stop offset="100%" stop-color="#5c6866"/>
+    </linearGradient>
+    <linearGradient id="limestone" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f0ebe2"/>
+      <stop offset="100%" stop-color="#d4cab8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#dawnSky)"/>
+  <!-- Calm sea horizon -->
+  <rect x="0" y="545" width="1600" height="210" fill="url(#sea)"/>
+  <!-- Sun reflection path -->
+  <ellipse cx="900" cy="495" rx="95" ry="95" fill="#fff6df" opacity="0.72"/>
+  <rect x="815" y="545" width="170" height="190" fill="#fce8c2" opacity="0.28"/>
+
+  <!-- Whitewashed colonnade facade with three arched bays -->
+  <path d="M0,0 L1600,0 L1600,750 L1440,750 L1440,420 A160,160 0 0,0 1120,420 L1120,750 L960,750 L960,420 A160,160 0 0,0 640,420 L640,750 L480,750 L480,420 A160,160 0 0,0 160,420 L160,750 L0,750 Z" fill="url(#limestone)"/>
+  <!-- Inner arch soffit thickness -->
+  <g stroke="#b7ab97" stroke-width="16" fill="none">
+    <path d="M168,750 L168,420 A152,152 0 0,1 472,420"/>
+    <path d="M648,750 L648,420 A152,152 0 0,1 952,420"/>
+    <path d="M1128,750 L1128,420 A152,152 0 0,1 1432,420"/>
+  </g>
+  <!-- Laminated bamboo shade canopy -->
+  <g stroke="#8a653f" stroke-width="6" opacity="0.62">
+    <line x1="0" y1="165" x2="1600" y2="165"/>
+    <line x1="0" y1="185" x2="1600" y2="185"/>
+    <line x1="0" y1="205" x2="1600" y2="205"/>
+  </g>
+
+  <!-- Stone promenade floor -->
+  <rect x="0" y="750" width="1600" height="250" fill="#d8cfc0"/>
+  <!-- Diagonal morning shadows from arches -->
+  <g fill="#736a5c" opacity="0.22">
+    <polygon points="0,750 160,750 40,1000 0,1000"/>
+    <polygon points="480,750 640,750 510,1000 360,1000"/>
+    <polygon points="960,750 1120,750 990,1000 840,1000"/>
+    <polygon points="1440,750 1600,750 1500,1000 1320,1000"/>
+  </g>
+
+  <text x="64" y="78" fill="#292524" font-family="Georgia, serif" font-size="18" letter-spacing="2" opacity="0.68">RN-06 · TELUK SANUR</text>
+</svg>

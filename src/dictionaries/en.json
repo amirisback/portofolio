@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Amir App",
+    "appName": "RuangNara Studio",
     "loading": "Loading...",
     "error": "An error occurred",
     "retry": "Retry",
@@ -22,7 +22,9 @@
     "about": "About",
     "contact": "Contact",
     "menu": "Menu",
-    "language": "Language"
+    "language": "Language",
+    "works": "Works",
+    "startProject": "Start Project Brief"
   },
   "theme": {
     "label": "Theme",
@@ -31,28 +33,42 @@
     "system": "System"
   },
   "home": {
-    "title": "Welcome",
-    "subtitle": "To get started, edit the page.tsx file.",
-    "description": "Looking for a starting point or more instructions? Head over to",
-    "templates": "Templates",
-    "learning": "Learning Center",
-    "deployNow": "Deploy Now",
-    "documentation": "Documentation"
+    "title": "RuangNara Studio",
+    "subtitle": "Architecture and interiors shaped by natural light, honest materials, and everyday stories.",
+    "description": "Design practice across Jakarta, Bandung, and Bali crafting private residences, commercial spaces, and calm hospitality retreats.",
+    "templates": "Work Archive",
+    "learning": "About Studio",
+    "deployNow": "Submit Project Brief",
+    "documentation": "Explore Works",
+    "featuredTitle": "Selected Works",
+    "featuredDescription": "A curated archive of architectural and interior commissions reflecting proportion, tactile craft, and site discipline.",
+    "viewAllWorks": "View All Works",
+    "specializationTitle": "Focus & Specializations",
+    "specializationDescription": "Cross-disciplinary craft from site study through bespoke furniture detailing.",
+    "testimonialsTitle": "Client Notes",
+    "testimonialsDescription": "Reflections from homeowners, cafe founders, and hospitality operators.",
+    "availabilityTitle": "Accepting new project briefs for Q2 2026",
+    "availabilityDescription": "We cap commissions each semester so principal oversight stays hands-on from concept to handover."
   },
   "metadata": {
-    "title": "Amir App",
-    "description": "Amir App — Progressive Web Application"
+    "title": "RuangNara Studio — Architecture, Interior & Commercial Spaces",
+    "description": "Editorial portfolio of RuangNara Studio in Jakarta, Bandung, and Bali. Curated residential, commercial, hospitality, and interior case studies."
   },
   "error": {
     "notFound": "Page not found",
-    "notFoundDescription": "Sorry, the page you are looking for does not exist.",
+    "notFoundDescription": "Sorry, the page or case study you are looking for is unavailable.",
     "serverError": "Server Error",
     "serverErrorDescription": "A server error occurred. Please try again later.",
     "goHome": "Go to Homepage"
   },
   "footer": {
-    "copyright": "© {year} Amir App. All rights reserved.",
-    "madeWith": "Made with"
+    "copyright": "© {year} RuangNara Studio. All rights reserved.",
+    "madeWith": "Designed in Jakarta, Bandung & Bali",
+    "tagline": "Architecture, interior, and commercial space practice focused on quiet proportion and enduring materials.",
+    "navigationHeading": "Navigation",
+    "studiosHeading": "Studios",
+    "connectHeading": "Connect",
+    "availabilityNote": "Q1 full · 2 slots remaining for Q2"
   },
   "demo": {
     "title": "ID Encryption & Obfuscation",
@@ -74,5 +90,80 @@
     "errorInvalidNumber": "Please enter a valid positive number.",
     "errorEmptyText": "Text cannot be empty.",
     "success": "Success!"
+  },
+  "portfolio": {
+    "galleryTitle": "Work Archive",
+    "galleryDescription": "A visual collection of built works and in-progress commissions across Indonesian landscapes.",
+    "filterAll": "All",
+    "filterLabel": "Filter project categories",
+    "emptyState": "No projects match this category yet.",
+    "viewCaseStudy": "Read Case Study",
+    "previewImage": "Preview",
+    "showingCount": "Showing {count} projects",
+    "layoutGrid": "Grid",
+    "layoutEditorial": "Editorial",
+    "caseStudy": {
+      "backToGallery": "Back to Archive",
+      "client": "Client",
+      "year": "Year",
+      "location": "Location",
+      "area": "Floor Area",
+      "role": "Role & Scope",
+      "status": "Status",
+      "briefTitle": "Brief & Challenge",
+      "processTitle": "Execution Process",
+      "galleryTitle": "Full Visual Gallery",
+      "galleryHint": "Select any frame to open the high-resolution lightbox.",
+      "outcomeTitle": "Outcome & Impact",
+      "deliverablesTitle": "Deliverables",
+      "testimonialTitle": "Client Testimonial",
+      "nextProject": "Next Project",
+      "discussSimilar": "Discuss a similar commission"
+    }
+  },
+  "about": {
+    "title": "About the Studio",
+    "subtitle": "Designing spaces that age with grace, rooted in tropical climate and daily ritual.",
+    "philosophyTitle": "Design Philosophy",
+    "awardsTitle": "Awards & Publications",
+    "teamTitle": "Core Team",
+    "servicesTitle": "Design Services",
+    "workflowTitle": "Process & Timeline",
+    "ctaTitle": "Planning a site or spatial renovation?",
+    "ctaButton": "Submit Project Brief"
+  },
+  "contact": {
+    "title": "Contact & Project Brief",
+    "subtitle": "Share your site context, spatial scale, and target schedule. Our principals respond within 2 business days.",
+    "availabilityBadge": "Slot Availability",
+    "slotQ1Label": "Q1 2026",
+    "slotQ2Label": "Q2 2026",
+    "quickContactTitle": "Direct Channels",
+    "formTitle": "Project Brief Form",
+    "nameLabel": "Full Name",
+    "namePlaceholder": "e.g. Nadia Kartika",
+    "emailLabel": "Email Address",
+    "emailPlaceholder": "name@company.com",
+    "phoneLabel": "WhatsApp Number",
+    "phonePlaceholder": "+62 812 xxxx xxxx",
+    "projectTypeLabel": "Project Type",
+    "timelineLabel": "Estimated Start Schedule",
+    "budgetLabel": "Estimated Budget Range",
+    "locationLabel": "City / Site Location",
+    "locationPlaceholder": "e.g. Kemang, South Jakarta",
+    "descriptionLabel": "Short Project Brief",
+    "descriptionPlaceholder": "Describe the site area, spatial goals, or atmosphere references you admire.",
+    "submitButton": "Send Project Brief",
+    "successTitle": "Project brief received",
+    "successMessage": "Thank you, {name}. Your brief summary is logged under reference {ref}. We will reply via {email} within 2 business days.",
+    "sendAnother": "Submit Another Brief"
+  },
+  "lightbox": {
+    "previous": "Previous image",
+    "next": "Next image",
+    "close": "Close lightbox",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "keyboardHint": "Use left/right arrows or Esc to close"
   }
 }

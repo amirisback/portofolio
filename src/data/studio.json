@@ -1,0 +1,176 @@
+{
+  "name": "RuangNara Studio",
+  "tagline": "Arsitektur, desain interior, dan ruang komersial berkarakter tropis kontemporer.",
+  "foundedYear": 2018,
+  "email": "halo@ruangnara.studio",
+  "whatsappNumber": "6281288901240",
+  "whatsappDisplay": "+62 812 8890 1240",
+  "instagramHandle": "@ruangnara.studio",
+  "instagramUrl": "https://instagram.com/ruangnara.studio",
+  "philosophy": {
+    "lead": "Kami percaya arsitektur yang baik bekerja secara senyap: membingkai cahaya alami, memberi tempat bagi angin tropis, dan menjadi semakin indah seiring patina waktu.",
+    "principles": [
+      {
+        "index": "01",
+        "title": "Kejujuran Material",
+        "description": "Kami memprioritaskan batu alam, kayu lokal, bata terakota, dan plester mineral yang tampil apa adanya tanpa lapisan imitasi berumur pendek."
+      },
+      {
+        "index": "02",
+        "title": "Responsif Iklim Tropis",
+        "description": "Setiap proyek diawali pembacaan arah matahari, curah hujan, dan vegetasi tapak agar ruang nyaman dihuni sebelum bergantung pada mesin."
+      },
+      {
+        "index": "03",
+        "title": "Keterlibatan Prinsipal",
+        "description": "Kami membatasi maksimal enam proyek baru per tahun supaya setiap detail gambar kerja dan supervisi lapangan dipimpin langsung oleh pendiri."
+      }
+    ]
+  },
+  "locations": [
+    {
+      "city": "Jakarta",
+      "address": "Jl. Kemang Timur No. 48, Jakarta Selatan 12730",
+      "phone": "+62 21 7180 442",
+      "hours": "Senin – Jumat, 09.00 – 18.00 WIB"
+    },
+    {
+      "city": "Bandung",
+      "address": "Jl. Ciumbuleuit No. 112, Bandung 40141",
+      "phone": "+62 22 2034 891",
+      "hours": "Dengan janji temu"
+    },
+    {
+      "city": "Bali",
+      "address": "Jl. Pantai Batu Mejan No. 19, Canggu, Badung 80361",
+      "phone": "+62 361 844 210",
+      "hours": "Senin – Jumat, 09.30 – 17.30 WITA"
+    }
+  ],
+  "team": [
+    {
+      "name": "Nara Wijaya",
+      "role": "Prinsipal Arsitek & Pendiri",
+      "studio": "Jakarta",
+      "bio": "Lulusan Arsitektur ITB dengan pengalaman lebih dari 14 tahun merancang hunian tropis dan ruang publik berorientasi konteks.",
+      "initials": "NW"
+    },
+    {
+      "name": "Sekar Prameswari",
+      "role": "Direktur Desain Interior",
+      "studio": "Jakarta",
+      "bio": "Memimpin riset material taktil, kurasi furnitur kustom, serta kolaborasi dengan pengrajin kayu dan keramik di Jawa dan Bali.",
+      "initials": "SP"
+    },
+    {
+      "name": "Arya Gunawan",
+      "role": "Kepala Arsitektur Hospitality",
+      "studio": "Bali",
+      "bio": "Spesialis pengembangan tapak berkontur, resor pesisir tahan korosi, dan integrasi lanskap endemik.",
+      "initials": "AG"
+    },
+    {
+      "name": "Tegar Hidayat",
+      "role": "Manajer Teknis & Supervisi",
+      "studio": "Bandung",
+      "bio": "Memastikan gambar kerja, struktur, dan standar kualitas pengerjaan pengrajin terlaksana presisi di lapangan.",
+      "initials": "TH"
+    }
+  ],
+  "awards": [
+    {
+      "year": "2025",
+      "title": "IAI Jakarta Awards — Kategori Hunian Tropis",
+      "institution": "Ikatan Arsitek Indonesia",
+      "project": "Rumah Teduh Dharmawangsa"
+    },
+    {
+      "year": "2025",
+      "title": "Publikasi Unggulan — Architecture in Southeast Asia",
+      "institution": "Nusa Architectural Press",
+      "project": "Paviliun Kopi Svara"
+    },
+    {
+      "year": "2024",
+      "title": "Shortlist Konservasi & Reuse Adaptif",
+      "institution": "Jakarta Design Biennale",
+      "project": "Galeri Seni Loka"
+    },
+    {
+      "year": "2024",
+      "title": "Hospitality Design Honor Roll",
+      "institution": "Bali Design Review",
+      "project": "Vila Kaldera Ubud"
+    }
+  ],
+  "services": [
+    {
+      "index": "01",
+      "title": "Arsitektur Residensial",
+      "scope": "Rumah tinggal, vila pribadi & renovasi menyeluruh",
+      "duration": "12 – 20 minggu desain",
+      "description": "Perancangan dari studi tapak, gubahan massa, gambar kerja teknis lengkap, hingga pendampingan konstruksi berkala."
+    },
+    {
+      "index": "02",
+      "title": "Ruang Komersial & F&B",
+      "scope": "Kafe, roastery, butik, galeri & kantor kreatif",
+      "duration": "8 – 14 minggu desain",
+      "description": "Merancang pengalaman pengunjung, alur operasional staf, akustik, pencahayaan, dan identitas spasial yang kuat."
+    },
+    {
+      "index": "03",
+      "title": "Hospitality & Retret",
+      "scope": "Butik resor, kompleks vila & paviliun wisata",
+      "duration": "16 – 28 minggu desain",
+      "description": "Masterplan kawasan berkontur, efisiensi modul bangunan, serta pemilihan material tahan iklim tropis dan pesisir."
+    },
+    {
+      "index": "04",
+      "title": "Interior & Furnitur Kustom",
+      "scope": "Apartemen, penthouse, millwork & kurasi objek",
+      "duration": "8 – 16 minggu desain",
+      "description": "Penataan ruang dalam, desain furnitur built-in, skema warna material, hingga penataan akhir bersama artisan lokal."
+    }
+  ],
+  "workflow": [
+    {
+      "phase": "Tahap 01",
+      "title": "Brief & Studi Tapak",
+      "weeks": "Minggu 1–3",
+      "description": "Diskusi kebutuhan hidup atau bisnis, survei lahan, pembacaan regulasi, serta validasi estimasi anggaran awal."
+    },
+    {
+      "phase": "Tahap 02",
+      "title": "Konsep Skematik",
+      "weeks": "Minggu 4–8",
+      "description": "Pengembangan denah, studi massa 3D, referensi material utama, dan pengujian arah cahaya pada ruang penting."
+    },
+    {
+      "phase": "Tahap 03",
+      "title": "Pengembangan Desain & DED",
+      "weeks": "Minggu 9–18",
+      "description": "Koordinasi struktur dan MEP, gambar detail interior-eksterior, spesifikasi material, serta dokumen tender kontraktor."
+    },
+    {
+      "phase": "Tahap 04",
+      "title": "Supervisi & Kurasi Akhir",
+      "weeks": "Sesuai durasi konstruksi",
+      "description": "Kunjungan lapangan berkala, persetujuan sampel finishing, serta penataan pencahayaan dan furnitur saat serah terima."
+    }
+  ],
+  "availability": [
+    {
+      "quarter": "Kuartal I 2026",
+      "status": "Penuh",
+      "remainingSlots": 0,
+      "note": "Seluruh kapasitas tim teralokasi untuk 3 proyek aktif di Jakarta dan Ubud."
+    },
+    {
+      "quarter": "Kuartal II 2026",
+      "status": "Terbatas",
+      "remainingSlots": 2,
+      "note": "Menerima 2 brief proyek baru (Residensial atau Komersial/Hospitality)."
+    }
+  ]
+}

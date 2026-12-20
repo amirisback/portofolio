@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="Palet material travertine, kayu jati, terakota, dan perunggu">
+  <defs>
+    <filter id="drop" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="18" dy="24" stdDeviation="20" flood-color="#292524" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <!-- Linen drafting table surface -->
+  <rect width="1600" height="1000" fill="#ece6db"/>
+
+  <!-- Travertine slab -->
+  <g filter="url(#drop)">
+    <rect x="140" y="140" width="460" height="580" fill="#d9cfc0"/>
+    <g stroke="#c2b7a5" stroke-width="2" opacity="0.75">
+      <line x1="160" y1="220" x2="580" y2="220"/>
+      <line x1="140" y1="340" x2="590" y2="335"/>
+      <line x1="150" y1="490" x2="600" y2="495"/>
+      <line x1="165" y1="620" x2="575" y2="612"/>
+    </g>
+  </g>
+
+  <!-- Smoked teak plank -->
+  <g filter="url(#drop)">
+    <rect x="520" y="250" width="380" height="590" fill="#6b4d33"/>
+    <g stroke="#4a3320" stroke-width="2" opacity="0.65">
+      <line x1="560" y1="250" x2="560" y2="840"/>
+      <line x1="615" y1="250" x2="615" y2="840"/>
+      <line x1="680" y1="250" x2="680" y2="840"/>
+      <line x1="745" y1="250" x2="745" y2="840"/>
+      <line x1="820" y1="250" x2="820" y2="840"/>
+    </g>
+  </g>
+
+  <!-- Terracotta sample tile -->
+  <g filter="url(#drop)">
+    <rect x="840" y="120" width="330" height="330" fill="#9c5b3e"/>
+    <rect x="875" y="155" width="260" height="260" fill="none" stroke="#c78b6e" stroke-width="2" opacity="0.45"/>
+  </g>
+
+  <!-- Andesite dark stone block -->
+  <g filter="url(#drop)">
+    <rect x="960" y="420" width="460" height="390" fill="#3a3733"/>
+    <circle cx="1090" cy="540" r="6" fill="#524d47"/>
+    <circle cx="1220" cy="640" r="9" fill="#524d47"/>
+    <circle cx="1310" cy="520" r="5" fill="#524d47"/>
+  </g>
+
+  <!-- Brushed bronze bar -->
+  <g filter="url(#drop)">
+    <rect x="330" y="540" width="440" height="96" fill="#a16207"/>
+    <rect x="330" y="540" width="440" height="16" fill="#ca8a04" opacity="0.55"/>
+  </g>
+
+  <!-- Raw linen swatch -->
+  <g filter="url(#drop)">
+    <rect x="1150" y="170" width="290" height="300" fill="#f5f0e6"/>
+    <g stroke="#d9cfc0" stroke-width="1">
+      <line x1="1150" y1="200" x2="1440" y2="200"/>
+      <line x1="1150" y1="230" x2="1440" y2="230"/>
+      <line x1="1150" y1="260" x2="1440" y2="260"/>
+      <line x1="1150" y1="290" x2="1440" y2="290"/>
+      <line x1="1150" y1="320" x2="1440" y2="320"/>
+      <line x1="1150" y1="350" x2="1440" y2="350"/>
+      <line x1="1150" y1="380" x2="1440" y2="380"/>
+      <line x1="1150" y1="410" x2="1440" y2="410"/>
+    </g>
+  </g>
+
+  <text x="64" y="88" fill="#292524" font-family="Georgia, serif" font-size="18" letter-spacing="2" opacity="0.72">ARSIP MATERIAL · STUDIO</text>
+  <text x="1536" y="936" text-anchor="end" fill="#57534e" font-family="monospace" font-size="15" letter-spacing="1.5">TRAVERTINE / ULIN / TERAKOTA / PERUNGGU</text>
+</svg>

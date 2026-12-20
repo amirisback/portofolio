@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Amir App",
+    "appName": "RuangNara Studio",
     "loading": "Memuat...",
     "error": "Terjadi kesalahan",
     "retry": "Coba Lagi",
@@ -22,7 +22,9 @@
     "about": "Tentang",
     "contact": "Kontak",
     "menu": "Menu",
-    "language": "Bahasa"
+    "language": "Bahasa",
+    "works": "Karya",
+    "startProject": "Mulai Brief Proyek"
   },
   "theme": {
     "label": "Tema",
@@ -31,28 +33,42 @@
     "system": "Sistem"
   },
   "home": {
-    "title": "Selamat Datang",
-    "subtitle": "Untuk memulai, edit file page.tsx.",
-    "description": "Mencari titik awal atau instruksi lebih lanjut? Kunjungi",
-    "templates": "Template",
-    "learning": "Pusat Belajar",
-    "deployNow": "Deploy Sekarang",
-    "documentation": "Dokumentasi"
+    "title": "RuangNara Studio",
+    "subtitle": "Arsitektur dan interior yang memberi ruang bagi cahaya, material, dan cerita penghuninya.",
+    "description": "Studio desain berbasis di Jakarta, Bandung, dan Bali untuk hunian privat, ruang komersial, serta hospitality berkarakter.",
+    "templates": "Galeri Karya",
+    "learning": "Tentang Studio",
+    "deployNow": "Kirim Brief Proyek",
+    "documentation": "Lihat Karya",
+    "featuredTitle": "Karya Terkurasi",
+    "featuredDescription": "Seleksi proyek arsitektur dan interior yang merepresentasikan presisi proporsi, kejujuran material, dan eksekusi lapangan.",
+    "viewAllWorks": "Lihat Seluruh Karya",
+    "specializationTitle": "Fokus & Spesialisasi",
+    "specializationDescription": "Pendekatan lintas disiplin dari studi tapak hingga detail furnitur kustom.",
+    "testimonialsTitle": "Suara Klien",
+    "testimonialsDescription": "Catatan kolaborasi langsung dari pemilik hunian, pendiri kafe, dan pengelola destinasi.",
+    "availabilityTitle": "Menerima brief proyek baru untuk Kuartal II 2026",
+    "availabilityDescription": "Kami membatasi jumlah proyek per semester agar keterlibatan prinsipal terjaga dari konsep hingga serah terima."
   },
   "metadata": {
-    "title": "Amir App",
-    "description": "Amir App — Aplikasi Web Progressive"
+    "title": "RuangNara Studio — Arsitektur, Interior & Ruang Komersial",
+    "description": "Portofolio editorial RuangNara Studio di Jakarta, Bandung, dan Bali. Galeri karya residensial, komersial, hospitality, dan studi kasus desain mendalam."
   },
   "error": {
     "notFound": "Halaman tidak ditemukan",
-    "notFoundDescription": "Maaf, halaman yang Anda cari tidak ada.",
+    "notFoundDescription": "Maaf, halaman atau studi kasus yang Anda cari tidak tersedia.",
     "serverError": "Kesalahan Server",
     "serverErrorDescription": "Terjadi kesalahan pada server. Silakan coba lagi nanti.",
     "goHome": "Kembali ke Beranda"
   },
   "footer": {
-    "copyright": "© {year} Amir App. Semua hak dilindungi.",
-    "madeWith": "Dibuat dengan"
+    "copyright": "© {year} RuangNara Studio. Semua hak dilindungi.",
+    "madeWith": "Dirancang di Jakarta, Bandung & Bali",
+    "tagline": "Studio arsitektur, desain interior, dan ruang komersial yang berfokus pada ketenangan proporsi dan ketahanan material.",
+    "navigationHeading": "Navigasi",
+    "studiosHeading": "Studio",
+    "connectHeading": "Terhubung",
+    "availabilityNote": "Slot Kuartal I penuh · Kuartal II tersisa 2 slot"
   },
   "demo": {
     "title": "Enkripsi & Penyamaran ID",
@@ -74,5 +90,80 @@
     "errorInvalidNumber": "Silakan masukkan angka positif yang valid.",
     "errorEmptyText": "Teks tidak boleh kosong.",
     "success": "Sukses!"
+  },
+  "portfolio": {
+    "galleryTitle": "Galeri Karya",
+    "galleryDescription": "Arsip visual proyek yang telah terbangun maupun dalam tahap penyelesaian di berbagai lanskap Indonesia.",
+    "filterAll": "Semua",
+    "filterLabel": "Filter kategori karya",
+    "emptyState": "Belum ada proyek untuk kategori ini.",
+    "viewCaseStudy": "Baca Studi Kasus",
+    "previewImage": "Pratinjau",
+    "showingCount": "Menampilkan {count} proyek",
+    "layoutGrid": "Grid",
+    "layoutEditorial": "Editorial",
+    "caseStudy": {
+      "backToGallery": "Kembali ke Galeri",
+      "client": "Klien",
+      "year": "Tahun",
+      "location": "Lokasi",
+      "area": "Luas Area",
+      "role": "Lingkup Peran",
+      "status": "Status",
+      "briefTitle": "Brief & Tantangan",
+      "processTitle": "Proses Eksekusi",
+      "galleryTitle": "Galeri Visual Penuh",
+      "galleryHint": "Klik gambar untuk membuka inspeksi lightbox resolusi tinggi.",
+      "outcomeTitle": "Hasil & Dampak",
+      "deliverablesTitle": "Lingkup Hasil Kerja",
+      "testimonialTitle": "Testimoni Klien",
+      "nextProject": "Proyek Berikutnya",
+      "discussSimilar": "Diskusikan proyek serupa"
+    }
+  },
+  "about": {
+    "title": "Tentang Studio",
+    "subtitle": "Merancang ruang yang matang seiring waktu, berakar pada iklim tropis dan keseharian penghuninya.",
+    "philosophyTitle": "Filosofi Desain",
+    "awardsTitle": "Penghargaan & Publikasi",
+    "teamTitle": "Tim Inti",
+    "servicesTitle": "Layanan Desain",
+    "workflowTitle": "Alur & Jadwal Kerja",
+    "ctaTitle": "Punya rencana lahan atau renovasi ruang?",
+    "ctaButton": "Ajukan Brief Proyek"
+  },
+  "contact": {
+    "title": "Kontak & Brief Proyek",
+    "subtitle": "Ceritakan gambaran lahan, skala ruang, dan waktu pelaksanaan yang Anda bayangkan. Tim prinsipal kami merespons dalam 2 hari kerja.",
+    "availabilityBadge": "Status Ketersediaan Slot",
+    "slotQ1Label": "Kuartal I 2026",
+    "slotQ2Label": "Kuartal II 2026",
+    "quickContactTitle": "Kontak Cepat",
+    "formTitle": "Formulir Brief Singkat",
+    "nameLabel": "Nama Lengkap",
+    "namePlaceholder": "Contoh: Nadia Kartika",
+    "emailLabel": "Alamat Email",
+    "emailPlaceholder": "nama@perusahaan.id",
+    "phoneLabel": "Nomor WhatsApp",
+    "phonePlaceholder": "+62 812 xxxx xxxx",
+    "projectTypeLabel": "Jenis Proyek",
+    "timelineLabel": "Estimasi Jadwal Mulai",
+    "budgetLabel": "Rentang Budget Desain & Konstruksi",
+    "locationLabel": "Kota / Lokasi Lahan",
+    "locationPlaceholder": "Contoh: Kemang, Jakarta Selatan",
+    "descriptionLabel": "Deskripsi Singkat Proyek",
+    "descriptionPlaceholder": "Bagikan luas lahan/ruang, kebutuhan utama, atau referensi suasana yang Anda sukai.",
+    "submitButton": "Kirim Brief Proyek",
+    "successTitle": "Brief proyek berhasil diterima",
+    "successMessage": "Terima kasih, {name}. Salinan ringkasan brief Anda telah dicatat dengan nomor referensi {ref}. Kami akan menghubungi melalui {email} dalam 2 hari kerja.",
+    "sendAnother": "Kirim Brief Lainnya"
+  },
+  "lightbox": {
+    "previous": "Gambar sebelumnya",
+    "next": "Gambar berikutnya",
+    "close": "Tutup lightbox",
+    "zoomIn": "Perbesar",
+    "zoomOut": "Perkecil",
+    "keyboardHint": "Gunakan panah kiri/kanan atau Esc untuk menutup"
   }
 }

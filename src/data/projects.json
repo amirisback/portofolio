@@ -1,0 +1,520 @@
+[
+  {
+    "id": "prj-01",
+    "slug": "rumah-teduh-dharmawangsa",
+    "archiveNumber": "RN-01",
+    "title": "Rumah Teduh Dharmawangsa",
+    "subtitle": "Hunian tropis modern berorientasi halaman dalam dengan batu andesit dan kayu ulin.",
+    "category": "Residensial",
+    "year": 2025,
+    "location": "Jakarta Selatan",
+    "area": "680 m²",
+    "client": "Keluarga Wibisono",
+    "role": "Arsitektur, Interior & Lanskap",
+    "status": "Selesai Dibangun",
+    "featured": true,
+    "heroImage": {
+      "id": "img-rt-1",
+      "src": "/images/project-dharmawangsa.svg",
+      "alt": "Fasad beton ekspos dan kisi kayu jati Rumah Teduh Dharmawangsa menghadap kolam refleksi",
+      "caption": "Fasad timur dengan kantilever peneduh matahari pagi dan kolam refleksi dangkal.",
+      "phase": "Sesudah",
+      "aspect": "landscape"
+    },
+    "summary": "Transformasi lahan sudut di Jakarta Selatan menjadi rumah tiga generasi yang sejuk secara pasif dan tenang secara visual.",
+    "brief": "Keluarga Wibisono menginginkan tempat tinggal untuk tiga generasi yang tetap terasa lapang dan privat di tengah padatnya kawasan Dharmawangsa. Ruang makan, perpustakaan keluarga, dan taman tengah harus menjadi poros interaksi harian.",
+    "challenge": "Orientasi barat lahan menerima panas matahari sore yang intens, sementara tinggi muka air tanah saat musim hujan menuntut perencanaan drainase tapak yang presisi tanpa meninggikan bangunan secara berlebihan.",
+    "solution": "Kami menyusun massa bangunan berbentuk huruf U mengitari taman air pusat. Lapisan kedua berupa kisi kayu ulin dapat diputar untuk menyaring cahaya barat sekaligus menjaga aliran udara silang alami di sepanjang koridor lantai dua.",
+    "deliverables": [
+      "Masterplan tapak & studi orientasi matahari",
+      "Gambar kerja arsitektur, struktur & MEP",
+      "Desain interior dan furnitur kustom kayu jati",
+      "Pengawasan berkala konstruksi 14 bulan"
+    ],
+    "process": [
+      {
+        "step": "01",
+        "title": "Audit Tapak & Iklim Mikro",
+        "duration": "4 minggu",
+        "description": "Pemetaan arah angin, sudut bayangan tahunan, serta survei pohon eksisting yang dipertahankan."
+      },
+      {
+        "step": "02",
+        "title": "Konsep Massa & Mockup Material",
+        "duration": "6 minggu",
+        "description": "Penyusunan maket studi 1:100 dan pengujian papan warna beton aci, batu andesit, serta finishing kayu."
+      },
+      {
+        "step": "03",
+        "title": "Dokumentasi Teknis & Tender",
+        "duration": "10 minggu",
+        "description": "Detail sambungan baja-kayu, penjadwalan pencahayaan hangat 2700K, dan koordinasi kontraktor."
+      },
+      {
+        "step": "04",
+        "title": "Supervisi Lapangan & Penataan",
+        "duration": "56 minggu",
+        "description": "Kontrol kualitas pengecoran, instalasi kisi, serta kurasi tekstil linen dan karya keramik lokal."
+      }
+    ],
+    "gallery": [
+      {
+        "id": "img-rt-1",
+        "src": "/images/project-dharmawangsa.svg",
+        "alt": "Fasad Rumah Teduh Dharmawangsa menghadap kolam refleksi",
+        "caption": "Fasad utama dengan bayangan kisi kayu ulin pada pukul 09.30 WIB.",
+        "phase": "Sesudah",
+        "aspect": "landscape"
+      },
+      {
+        "id": "img-rt-2",
+        "src": "/images/gallery-courtyard.svg",
+        "alt": "Halaman dalam dan tangga batu terapung",
+        "caption": "Poros taman tengah yang menghubungkan ruang keluarga dan paviliun orang tua.",
+        "phase": "Detail",
+        "aspect": "portrait"
+      },
+      {
+        "id": "img-rt-3",
+        "src": "/images/gallery-material.svg",
+        "alt": "Studi material travertine, kuningan sikat, dan kayu jati",
+        "caption": "Palet material taktil: plester kapur hangat, perunggu tua, dan serat jati alami.",
+        "phase": "Proses",
+        "aspect": "landscape"
+      }
+    ],
+    "outcome": "Suhu ruang tengah turun rata-rata 3,8°C dibandingkan bangunan lama tanpa pendingin ruangan aktif pada pagi hingga siang hari. Seluruh ruang utama kini terhubung visual dengan taman tropis yang rimbun.",
+    "impactMetrics": [
+      { "label": "Penurunan beban pendingin", "value": "34%" },
+      { "label": "Pencahayaan alami efektif", "value": "9 jam/hari" },
+      { "label": "Durasi konstruksi", "value": "14 bulan" }
+    ],
+    "testimonial": {
+      "quote": "Setiap sudut terasa tenang bahkan ketika Jakarta sedang sangat terik. RuangNara tidak hanya menggambar rumah, mereka mendengarkan ritme hidup keluarga kami dengan sangat teliti.",
+      "author": "Hendra Wibisono",
+      "role": "Pemilik Hunian",
+      "organization": "Rumah Teduh Dharmawangsa"
+    }
+  },
+  {
+    "id": "prj-02",
+    "slug": "paviliun-kopi-svara",
+    "archiveNumber": "RN-02",
+    "title": "Paviliun Kopi Svara",
+    "subtitle": "Roastery dan ruang seduh minimalis berbahan terakota lokal dan beton berwarna pasir.",
+    "category": "Komersial",
+    "year": 2025,
+    "location": "Bandung",
+    "area": "340 m²",
+    "client": "PT Svara Roastery Nusantara",
+    "role": "Arsitektur, Interior & Pencahayaan",
+    "status": "Beroperasi",
+    "featured": true,
+    "heroImage": {
+      "id": "img-sv-1",
+      "src": "/images/project-svara.svg",
+      "alt": "Interior Paviliun Kopi Svara dengan bar panjang batu kapur dan bukaan lengkung",
+      "caption": "Bar seduh monolitik sepanjang 7 meter di bawah bukaan cahaya zenithal.",
+      "phase": "Sesudah",
+      "aspect": "landscape"
+    },
+    "summary": "Ruang kopi di lereng Ciumbuleuit yang memadukan pengalaman edukasi sangrai dengan suasana sunyi galeri.",
+    "brief": "Svara membutuhkan ruang flagship pertama di Bandung yang mampu menampung mesin sangrai 15 kg, bar tasting interaktif, sekaligus area duduk kerja yang nyaman bagi komunitas kreatif kota.",
+    "challenge": "Tapak memanjang dengan selisih kontur 2,4 meter dan bangunan lama yang gelap tanpa ventilasi belakang.",
+    "solution": "Kami memotong atap bagian tengah menjadi skylight berbingkai baja tipis agar aroma kopi bertemu cahaya alami. Dinding terakota berpori disusun renggang untuk meredam gema percakapan sekaligus menyaring udara sejuk Bandung.",
+    "deliverables": [
+      "Rehab struktur eksisting & zonasi akustik",
+      "Desain bar tasting monolitik & kabinet penyimpanan biji",
+      "Skema pencahayaan siang-malam untuk ruang F&B",
+      "Sistem wayfinding & signage logam kuningan"
+    ],
+    "process": [
+      {
+        "step": "01",
+        "title": "Studi Alur Barista & Tamu",
+        "duration": "3 minggu",
+        "description": "Simulasi ergonomi bar seduh, antrean pemesanan, serta pergerakan pengiriman karung kopi."
+      },
+      {
+        "step": "02",
+        "title": "Eksplorasi Bata Terakota Lokal",
+        "duration": "4 minggu",
+        "description": "Uji pola susun bersama pengrajin Plered untuk menghasilkan tekstur dinding akustik."
+      },
+      {
+        "step": "03",
+        "title": "Pelaksanaan & Kalibrasi Cahaya",
+        "duration": "24 minggu",
+        "description": "Koordinasi kontraktor lokal dan penyetelan sudut lampu sorot pada permukaan batu kapur."
+      }
+    ],
+    "gallery": [
+      {
+        "id": "img-sv-1",
+        "src": "/images/project-svara.svg",
+        "alt": "Ruang bar utama Paviliun Kopi Svara",
+        "caption": "Poros utama bar seduh dengan cahaya sore yang memantul pada dinding plester.",
+        "phase": "Sesudah",
+        "aspect": "landscape"
+      },
+      {
+        "id": "img-sv-2",
+        "src": "/images/gallery-material.svg",
+        "alt": "Detail sambungan kayu dan bata terakota",
+        "caption": "Pertemuan finishing dinding terakota dan meja kayu sungkai solid.",
+        "phase": "Detail",
+        "aspect": "landscape"
+      },
+      {
+        "id": "img-sv-3",
+        "src": "/images/gallery-floorplan.svg",
+        "alt": "Skema aksonometri alur ruang Svara",
+        "caption": "Diagram zonasi ruang sangrai, tasting bar, dan teras taman belakang.",
+        "phase": "Proses",
+        "aspect": "landscape"
+      }
+    ],
+    "outcome": "Sejak pembukaan kuartal pertama, durasi kunjungan rata-rata meningkat menjadi 78 menit dan kapasitas tasting class terisi penuh setiap akhir pekan.",
+    "impactMetrics": [
+      { "label": "Kapasitas duduk efektif", "value": "84 kursi" },
+      { "label": "Pertumbuhan reservasi", "value": "+62%" },
+      { "label": "Waktu eksekusi", "value": "7 bulan" }
+    ],
+    "testimonial": {
+      "quote": "Desain ruangnya membuat pelanggan otomatis menurunkan suara dan menikmati kopi lebih lama. Investasi kami di kualitas ruang terbayar langsung lewat loyalitas pengunjung.",
+      "author": "Raka Pratama",
+      "role": "Pendiri & Head Roaster",
+      "organization": "Svara Roastery"
+    }
+  },
+  {
+    "id": "prj-03",
+    "slug": "vila-kaldera-ubud",
+    "archiveNumber": "RN-03",
+    "title": "Vila Kaldera Ubud",
+    "subtitle": "Kompleks empat paviliun peristirahatan di tepi jurang sungai dengan lanskap terasering.",
+    "category": "Hospitality",
+    "year": 2024,
+    "location": "Gianyar, Bali",
+    "area": "1.120 m²",
+    "client": "Kaldera Sanctuary Group",
+    "role": "Arsitektur, Interior & Kurasi Furnitur",
+    "status": "Beroperasi",
+    "featured": true,
+    "heroImage": {
+      "id": "img-vk-1",
+      "src": "/images/project-kaldera.svg",
+      "alt": "Paviliun Vila Kaldera Ubud di atas lereng lembah dengan kolam tak bertepi",
+      "caption": "Paviliun utama mengambang ringan di tepi kontur lembah Sungai Ayung.",
+      "phase": "Sesudah",
+      "aspect": "landscape"
+    },
+    "summary": "Retret intim yang menempatkan empat unit suite di antara pepohonan kelapa tua tanpa memutus kontur alami lembah.",
+    "brief": "Operator butik menginginkan vila eksklusif yang terasa seperti rumah koleksi seni pribadi alih-alih resor komersial besar, dengan tingkat privasi tinggi antar unit.",
+    "challenge": "Akses material ke tepi lereng curam hanya bisa dilalui kendaraan kecil dan seluruh pohon besar wajib dipertahankan berdasarkan izin lingkungan setempat.",
+    "solution": "Struktur lantai dasar menggunakan pondasi titik minim galian, sementara dinding menggabungkan batu paras Bali dan plester mineral abu hangat. Setiap suite memiliki teras meditasi yang menghadap langsung ke hutan tropis.",
+    "deliverables": [
+      "Masterplan kontur 4 paviliun & jalur setapak",
+      "Arsitektur & interior lengkap seluruh suite",
+      "Kurasi furnitur tenun tangan dan keramik artisan",
+      "Panduan pemeliharaan material iklim lembap"
+    ],
+    "process": [
+      {
+        "step": "01",
+        "title": "Pemetaan Topografi & Pohon",
+        "duration": "5 minggu",
+        "description": "Survei elevasi detail untuk mengunci penempatan empat paviliun tanpa penebangan pohon inti."
+      },
+      {
+        "step": "02",
+        "title": "Prototipe Suite Percontohan",
+        "duration": "12 minggu",
+        "description": "Pembangunan satu unit lebih awal untuk menguji ketahanan batu paras terhadap kelembapan Ubud."
+      },
+      {
+        "step": "03",
+        "title": "Konstruksi Modular & Lanskap",
+        "duration": "44 minggu",
+        "description": "Perakitan rangka atap kayu bengkirai dan penanaman vegetasi endemik."
+      }
+    ],
+    "gallery": [
+      {
+        "id": "img-vk-1",
+        "src": "/images/project-kaldera.svg",
+        "alt": "Panorama kolam dan paviliun Vila Kaldera Ubud",
+        "caption": "Garis cakrawala kolam menyatu dengan siluet lembah saat kabut pagi turun.",
+        "phase": "Sesudah",
+        "aspect": "landscape"
+      },
+      {
+        "id": "img-vk-2",
+        "src": "/images/gallery-courtyard.svg",
+        "alt": "Koridor terbuka menuju suite timur",
+        "caption": "Langkah batu alam di sela bayangan daun palem menuju paviliun timur.",
+        "phase": "Detail",
+        "aspect": "portrait"
+      }
+    ],
+    "outcome": "Tingkat hunian tahun pertama mencapai 88% dengan mayoritas tamu merupakan pengunjung berulang dan wisatawan desain dari Asia dan Eropa.",
+    "impactMetrics": [
+      { "label": "Tingkat hunian rata-rata", "value": "88%" },
+      { "label": "Pohon eksisting terjaga", "value": "100%" },
+      { "label": "Skor kepuasan tamu", "value": "4,9 / 5" }
+    ],
+    "testimonial": {
+      "quote": "Banyak resor di Bali terlihat megah namun terasa seragam. Kaldera memiliki ketenangan yang jujur dan proporsi yang langsung membuat tamu merasa pulang.",
+      "author": "Made Suryani",
+      "role": "Direktur Operasional",
+      "organization": "Kaldera Sanctuary Group"
+    }
+  },
+  {
+    "id": "prj-04",
+    "slug": "galeri-seni-loka",
+    "archiveNumber": "RN-04",
+    "title": "Galeri Seni Loka",
+    "subtitle": "Konversi rumah kolonial 1950-an menjadi ruang pamer kontemporer dengan cahaya terarah.",
+    "category": "Komersial",
+    "year": 2024,
+    "location": "Menteng, Jakarta",
+    "area": "520 m²",
+    "client": "Yayasan Seni Loka",
+    "role": "Konservasi Adaptif & Interior Galeri",
+    "status": "Selesai Dibangun",
+    "featured": true,
+    "heroImage": {
+      "id": "img-gl-1",
+      "src": "/images/project-loka.svg",
+      "alt": "Ruang pamer Galeri Seni Loka dengan langit-langit tinggi dan dinding kapur putih",
+      "caption": "Ruang pamer utama dengan jalur cahaya museum dan lantai teraso restorasi.",
+      "phase": "Sesudah",
+      "aspect": "landscape"
+    },
+    "summary": "Pelestarian fasad bersejarah di Menteng yang dihidupkan kembali sebagai ruang pamer patung dan seni lukis modern.",
+    "brief": "Yayasan Seni Loka mengakuisisi rumah era 1950-an dan ingin mengubahnya menjadi galeri publik tanpa menghilangkan karakter kolonial serta proporsi langit-langit aslinya.",
+    "challenge": "Struktur dinding bata tua tidak dapat menopang rel pencahayaan berat dan kontrol kelembapan ruang penyimpanan karya harus memenuhi standar kuratorial.",
+    "solution": "Kami menyisipkan rangka baja independen di balik plafon untuk menopang track light museum dan panel pamer geser. Lantai teraso asli dipoles ulang menggunakan metode kering agar warna aslinya kembali hangat.",
+    "deliverables": [
+      "Audit konservasi struktur lama",
+      "Sistem dinding pamer fleksibel & pencahayaan CRI 97",
+      "Ruang arsip dengan kontrol kelembapan",
+      "Ruang baca & taman patung belakang"
+    ],
+    "process": [
+      {
+        "step": "01",
+        "title": "Dokumentasi Warisan & Pengukuran",
+        "duration": "4 minggu",
+        "description": "Pemindaian dimensi bukaan jendela, kusen jati asli, dan pola teraso eksisting."
+      },
+      {
+        "step": "02",
+        "title": "Intervensi Struktur Ringan",
+        "duration": "8 minggu",
+        "description": "Penyusunan sistem rangka mandiri agar elemen dinding bersejarah tidak terbebani."
+      },
+      {
+        "step": "03",
+        "title": "Restorasi Finishing & Pencahayaan",
+        "duration": "28 minggu",
+        "description": "Pembersihan batu alam, pelapisan ulang kapur mineral, serta uji sudut cahaya karya."
+      }
+    ],
+    "gallery": [
+      {
+        "id": "img-gl-1",
+        "src": "/images/project-loka.svg",
+        "alt": "Ruang galeri utama Loka",
+        "caption": "Transisi ruang pamer barat ke taman patung dengan pintu pivot tinggi.",
+        "phase": "Sesudah",
+        "aspect": "landscape"
+      },
+      {
+        "id": "img-gl-2",
+        "src": "/images/gallery-floorplan.svg",
+        "alt": "Tata letak sirkulasi pameran",
+        "caption": "Sirkulasi pengunjung satu arah yang menghubungkan lima ruang pamer.",
+        "phase": "Proses",
+        "aspect": "landscape"
+      }
+    ],
+    "outcome": "Menjadi tuan rumah lebih dari 14 pameran seni rupa pada tahun perdana dan terpilih dalam nominasi penghargaan konservasi arsitektur kota.",
+    "impactMetrics": [
+      { "label": "Pameran tahun perdana", "value": "14 program" },
+      { "label": "Elemen asli dipertahankan", "value": "76%" },
+      { "label": "Indeks render warna lampu", "value": "CRI 97" }
+    ],
+    "testimonial": {
+      "quote": "Intervensi yang sangat hormat pada bangunan tua. Karya seni tampil hidup tanpa pernah terasa bersaing dengan arsitekturnya.",
+      "author": "Dina Maheswari",
+      "role": "Direktur Kuratorial",
+      "organization": "Yayasan Seni Loka"
+    }
+  },
+  {
+    "id": "prj-05",
+    "slug": "apartemen-senopati-loft",
+    "archiveNumber": "RN-05",
+    "title": "Apartemen Senopati Loft",
+    "subtitle": "Hunian vertikal monokrom hangat dengan furnitur built-in kayu walnut dan batu travertine.",
+    "category": "Interior",
+    "year": 2025,
+    "location": "Kebayoran Baru, Jakarta",
+    "area": "210 m²",
+    "client": "Pribadi",
+    "role": "Desain Interior & Furnitur Kustom",
+    "status": "Selesai Dibangun",
+    "featured": false,
+    "heroImage": {
+      "id": "img-sl-1",
+      "src": "/images/project-senopati.svg",
+      "alt": "Ruang duduk Apartemen Senopati Loft dengan panel kayu vertikal dan meja travertine",
+      "caption": "Dinding penyimpanan tersembunyi sepanjang 8 meter menjaga ketenangan garis visual.",
+      "phase": "Sesudah",
+      "aspect": "landscape"
+    },
+    "summary": "Renovasi menyeluruh unit apartemen lantai 28 menjadi tempat tinggal kolektor buku dan piringan hitam.",
+    "brief": "Klien menginginkan ruang yang lapang, minim kekacauan visual, namun memiliki tempat penyimpanan khusus bagi lebih dari 1.200 koleksi buku arsitektur dan audio analog.",
+    "challenge": "Ketinggian plafon eksisting terbatas di 2,75 meter dengan banyak balok struktur yang memecah ruang duduk.",
+    "solution": "Kami menyatukan sistem penyimpanan di satu bidang dinding penuh dengan finishing kayu walnut bertekstur matte. Seluruh sambungan pintu kabinet dirancang tanpa pegangan menonjol sehingga ruang terasa seperti galeri pribadi yang tenang.",
+    "deliverables": [
+      "Tata ruang ulang & optimasi penyimpanan",
+      "Millwork kustom dapur, lemari buku & area audio",
+      "Pemilihan furnitur lepas, karpet wol & tirai linen"
+    ],
+    "process": [
+      {
+        "step": "01",
+        "title": "Inventarisasi Koleksi Klien",
+        "duration": "2 minggu",
+        "description": "Pengukuran dimensi buku, perangkat audio, dan barang display harian."
+      },
+      {
+        "step": "02",
+        "title": "Detail Millwork & Pencahayaan",
+        "duration": "5 minggu",
+        "description": "Gambar produksi kabinet terintegrasi dengan ventilasi tersembunyi untuk amplifier."
+      },
+      {
+        "step": "03",
+        "title": "Instalasi & Styling Akhir",
+        "duration": "16 minggu",
+        "description": "Pemasangan presisi di lokasi apartemen dan penataan karya seni."
+      }
+    ],
+    "gallery": [
+      {
+        "id": "img-sl-1",
+        "src": "/images/project-senopati.svg",
+        "alt": "Interior ruang tamu Apartemen Senopati Loft",
+        "caption": "Keseimbangan tekstur wol, travertine, dan cahaya sore dari barat.",
+        "phase": "Sesudah",
+        "aspect": "landscape"
+      },
+      {
+        "id": "img-sl-2",
+        "src": "/images/gallery-material.svg",
+        "alt": "Palet material walnut dan kuningan",
+        "caption": "Kombinasi kuningan sikat, batu kapur, dan kayu walnut matte.",
+        "phase": "Detail",
+        "aspect": "landscape"
+      }
+    ],
+    "outcome": "Kapasitas penyimpanan meningkat hampir dua kali lipat sementara area gerak ruang duduk justru terasa jauh lebih lega.",
+    "impactMetrics": [
+      { "label": "Kapasitas koleksi buku", "value": "1.400 judul" },
+      { "label": "Efisiensi ruang gerak", "value": "+28%" },
+      { "label": "Durasi pengerjaan", "value": "5,5 bulan" }
+    ],
+    "testimonial": {
+      "quote": "Setiap detail kabinet terasa seakurat furnitur buatan tangan. Apartemen saya berubah menjadi tempat istirahat paling damai di tengah Jakarta.",
+      "author": "Bima Sasongko",
+      "role": "Arsitek Perangkat Lunak & Kolektor",
+      "organization": "Senopati Loft Residence"
+    }
+  },
+  {
+    "id": "prj-06",
+    "slug": "resort-teluk-sanur",
+    "archiveNumber": "RN-06",
+    "title": "Boutique Resort Teluk Sanur",
+    "subtitle": "Deretan suite tepi pantai dengan ritme beranda lengkung dan naungan kisi bambu laminasi.",
+    "category": "Hospitality",
+    "year": 2023,
+    "location": "Denpasar, Bali",
+    "area": "1.850 m²",
+    "client": "Sanur Horizon Hospitality",
+    "role": "Arsitektur & Masterplan Lanskap",
+    "status": "Beroperasi",
+    "featured": false,
+    "heroImage": {
+      "id": "img-ts-1",
+      "src": "/images/project-sanur.svg",
+      "alt": "Deretan beranda lengkung Boutique Resort Teluk Sanur menghadap laut pagi",
+      "caption": "Ritme beranda lengkung meredam silau pantulan air laut sekaligus membingkai matahari terbit.",
+      "phase": "Sesudah",
+      "aspect": "landscape"
+    },
+    "summary": "Resor tepi pantai berskala intim dengan 12 kamar suite yang mengutamakan ketahanan material terhadap udara garam.",
+    "brief": "Klien ingin menghidupkan kembali lahan pesisir lama di Sanur menjadi butik resor yang ramah keluarga dewasa dengan biaya perawatan jangka panjang rendah.",
+    "challenge": "Paparan angin laut dan garam tinggi mempercepat korosi logam serta pelapukan kayu lunak.",
+    "solution": "Kami memilih dinding plester kapur putih tahan cuaca, batu karang lokal, dan kisi bambu laminasi berpengawet alami. Seluruh perangkat logam menggunakan baja tahan karat kelas maritim dengan warna perunggu gelap.",
+    "deliverables": [
+      "Masterplan 12 suite, lobi & restoran pantai",
+      "Detail struktur tahan korosi pesisir",
+      "Pengawasan konstruksi & handover operasional"
+    ],
+    "process": [
+      {
+        "step": "01",
+        "title": "Kajian Korosi & Angin Pesisir",
+        "duration": "4 minggu",
+        "description": "Pemilihan spesifikasi material dan pelapisan pelindung untuk iklim tepi laut."
+      },
+      {
+        "step": "02",
+        "title": "Pengembangan Desain Suite",
+        "duration": "10 minggu",
+        "description": "Standardisasi modul struktur untuk efisiensi biaya dan jadwal konstruksi."
+      },
+      {
+        "step": "03",
+        "title": "Konstruksi & Penanaman Pesisir",
+        "duration": "60 minggu",
+        "description": "Pembangunan bertahap dengan taman pantai bervegetasi pandan dan ketapang."
+      }
+    ],
+    "gallery": [
+      {
+        "id": "img-ts-1",
+        "src": "/images/project-sanur.svg",
+        "alt": "Fasad lengkung Resort Teluk Sanur",
+        "caption": "Permainan bayangan matahari pagi di sepanjang lorong penghubung suite.",
+        "phase": "Sesudah",
+        "aspect": "landscape"
+      },
+      {
+        "id": "img-ts-2",
+        "src": "/images/gallery-courtyard.svg",
+        "alt": "Taman tengah dan kolam air tenang",
+        "caption": "Kolam penyangga iklim mikro di area penerima tamu.",
+        "phase": "Detail",
+        "aspect": "portrait"
+      }
+    ],
+    "outcome": "Biaya perawatan tahunan fasad turun 40% dibandingkan resor sebanding di area yang sama, dengan performa hunian stabil sepanjang tahun.",
+    "impactMetrics": [
+      { "label": "Jumlah suite", "value": "12 unit" },
+      { "label": "Efisiensi perawatan fasad", "value": "-40%" },
+      { "label": "Retensi tamu tahunan", "value": "37%" }
+    ],
+    "testimonial": {
+      "quote": "Keputusan memilih material tahan laut menyelamatkan banyak biaya operasional kami. Setelah lebih dari dua tahun beroperasi, teksturnya justru semakin berkarakter.",
+      "author": "Ayu Larasati",
+      "role": "General Manager",
+      "organization": "Sanur Horizon Hospitality"
+    }
+  }
+]

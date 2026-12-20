@@ -1,7 +1,7 @@
 import { test, expect } from "@playwright/test";
 
-test.describe("Next.js App Browser E2E", () => {
-  test("homepage renders main heading, demo link, and health endpoint", async ({
+test.describe("RuangNara Studio Browser E2E", () => {
+  test("homepage renders hero, navigation, and health endpoint", async ({
     page,
     request,
   }) => {
@@ -12,7 +12,9 @@ test.describe("Next.js App Browser E2E", () => {
 
     await page.goto("/");
     await expect(page.locator("h1")).toBeVisible();
-    await expect(page.getByRole("link", { name: "Demo Page" })).toBeVisible();
+    await expect(page.getByRole("link", { name: "Karya" })).toBeVisible();
+    await expect(page.getByRole("link", { name: "Tentang" })).toBeVisible();
+    await expect(page.getByRole("link", { name: "Kontak" })).toBeVisible();
   });
 
   test("404 fallback page renders cleanly for unknown routes", async ({
@@ -24,17 +26,33 @@ test.describe("Next.js App Browser E2E", () => {
     await expect(page.locator('a[href="/"]')).toBeVisible();
   });
 
-  test("demo encryption page obfuscates ID via Server Actions", async ({
+  test("gallery filters by category and opens lightbox modal", async ({
     page,
   }) => {
-    await page.goto("/demo-encryption");
+    await page.goto("/karya");
     await expect(page.locator("h1")).toBeVisible();
 
-    const sqidsInput = page.getByPlaceholder(/12345/);
-    await sqidsInput.fill("12345");
+    await page.getByRole("button", { name: /Residensial/ }).click();
+    await expect(page.getByText("Rumah Teduh Dharmawangsa")).toBeVisible();
+
     await page
-      .getByRole("button", { name: /Samarkan ID|Obfuscate ID/i })
+      .getByRole("button", { name: /Pratinjau/ })
+      .first()
       .click();
-    await expect(page.getByText("Encoded")).toBeVisible();
+    await expect(page.locator("dialog[open]")).toBeVisible();
+    await page.keyboard.press("Escape");
+    await expect(page.locator("dialog[open]")).not.toBeVisible();
+  });
+
+  test("case study detail renders structured sections and next project link", async ({
+    page,
+  }) => {
+    await page.goto("/karya/rumah-teduh-dharmawangsa");
+    await expect(
+      page.getByRole("heading", { name: "Rumah Teduh Dharmawangsa" })
+    ).toBeVisible();
+    await expect(page.getByText("Brief & Tantangan")).toBeVisible();
+    await expect(page.getByText("Proses Eksekusi")).toBeVisible();
+    await expect(page.getByText("Testimoni Klien")).toBeVisible();
   });
 });

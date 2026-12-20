@@ -2,13 +2,14 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Amir App",
-    short_name: "AmirApp",
-    description: "Amir App Progressive Web App",
+    name: "RuangNara Studio",
+    short_name: "RuangNara",
+    description:
+      "Portofolio arsitektur, desain interior, dan ruang komersial editorial di Jakarta, Bandung, dan Bali.",
     start_url: "/",
     display: "standalone",
-    background_color: "#ffffff",
-    theme_color: "#000000",
+    background_color: "#faf9f7",
+    theme_color: "#292524",
     icons: [
       {
         src: "/icon-192x192.png",

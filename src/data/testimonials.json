@@ -1,0 +1,42 @@
+[
+  {
+    "id": "tm-01",
+    "quote": "Setiap sudut terasa tenang bahkan ketika Jakarta sedang sangat terik. RuangNara tidak hanya menggambar rumah, mereka mendengarkan ritme hidup keluarga kami dengan sangat teliti.",
+    "author": "Hendra Wibisono",
+    "role": "Pemilik Hunian",
+    "organization": "Rumah Teduh Dharmawangsa",
+    "projectSlug": "rumah-teduh-dharmawangsa",
+    "projectTitle": "Rumah Teduh Dharmawangsa",
+    "location": "Jakarta Selatan"
+  },
+  {
+    "id": "tm-02",
+    "quote": "Desain ruangnya membuat pelanggan otomatis menurunkan suara dan menikmati kopi lebih lama. Investasi kami di kualitas ruang terbayar langsung lewat loyalitas pengunjung.",
+    "author": "Raka Pratama",
+    "role": "Pendiri & Head Roaster",
+    "organization": "Svara Roastery",
+    "projectSlug": "paviliun-kopi-svara",
+    "projectTitle": "Paviliun Kopi Svara",
+    "location": "Bandung"
+  },
+  {
+    "id": "tm-03",
+    "quote": "Banyak resor di Bali terlihat megah namun terasa seragam. Kaldera memiliki ketenangan yang jujur dan proporsi yang langsung membuat tamu merasa pulang.",
+    "author": "Made Suryani",
+    "role": "Direktur Operasional",
+    "organization": "Kaldera Sanctuary Group",
+    "projectSlug": "vila-kaldera-ubud",
+    "projectTitle": "Vila Kaldera Ubud",
+    "location": "Gianyar, Bali"
+  },
+  {
+    "id": "tm-04",
+    "quote": "Intervensi yang sangat hormat pada bangunan tua. Karya seni tampil hidup tanpa pernah terasa bersaing dengan arsitekturnya.",
+    "author": "Dina Maheswari",
+    "role": "Direktur Kuratorial",
+    "organization": "Yayasan Seni Loka",
+    "projectSlug": "galeri-seni-loka",
+    "projectTitle": "Galeri Seni Loka",
+    "location": "Menteng, Jakarta"
+  }
+]

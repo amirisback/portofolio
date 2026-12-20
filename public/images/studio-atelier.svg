@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1000" role="img" aria-label="Ruang kerja studio arsitektur RuangNara dengan maket kayu">
+  <defs>
+    <linearGradient id="studioWall" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2ede4"/>
+      <stop offset="100%" stop-color="#d8cfc0"/>
+    </linearGradient>
+    <linearGradient id="daylight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fffdf8" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#f2ede4" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="1000" fill="url(#studioWall)"/>
+
+  <!-- Tall industrial studio windows left -->
+  <rect x="0" y="0" width="290" height="760" fill="#e5dfd5"/>
+  <rect x="20" y="40" width="240" height="660" fill="#f9f5ed"/>
+  <g stroke="#292524" stroke-width="6">
+    <line x1="20" y1="260" x2="260" y2="260"/>
+    <line x1="20" y1="480" x2="260" y2="480"/>
+    <line x1="140" y1="40" x2="140" y2="700"/>
+  </g>
+  <polygon points="260,40 940,560 940,760 260,700" fill="url(#daylight)"/>
+
+  <!-- Pin-up architectural boards on back wall -->
+  <g fill="#faf8f3" stroke="#cfc6b7" stroke-width="2">
+    <rect x="380" y="130" width="220" height="290"/>
+    <rect x="640" y="130" width="220" height="290"/>
+    <rect x="900" y="130" width="220" height="290"/>
+  </g>
+  <!-- Minimal architectural elevation sketches -->
+  <g stroke="#292524" stroke-width="2" fill="none" opacity="0.65">
+    <rect x="415" y="190" width="150" height="90"/>
+    <line x1="415" y1="235" x2="565" y2="235"/>
+    <line x1="470" y1="190" x2="470" y2="280"/>
+    <path d="M680 340 L680 230 A70 70 0 0 1 820 230 L820 340"/>
+    <rect x="940" y="210" width="140" height="110"/>
+    <line x1="940" y1="270" x2="1080" y2="270" stroke="#a16207" stroke-width="3"/>
+  </g>
+
+  <!-- Large oak drafting table -->
+  <rect x="340" y="610" width="880" height="32" fill="#8a6845"/>
+  <rect x="370" y="642" width="32" height="260" fill="#2e2720"/>
+  <rect x="1158" y="642" width="32" height="260" fill="#2e2720"/>
+  <rect x="340" y="642" width="880" height="10" fill="#4f3a25"/>
+
+  <!-- Scale architectural timber model on table -->
+  <rect x="520" y="575" width="360" height="35" fill="#d9cfc0"/>
+  <rect x="560" y="520" width="140" height="55" fill="#ede7dc" stroke="#57534e" stroke-width="1.5"/>
+  <rect x="650" y="485" width="180" height="35" fill="#b7966e" stroke="#4f3a25" stroke-width="1.5"/>
+  <rect x="740" y="520" width="110" height="55" fill="#cfc5b5" stroke="#57534e" stroke-width="1.5"/>
+
+  <!-- Floor -->
+  <rect x="0" y="760" width="1400" height="240" fill="#b5ab9c"/>
+  <text x="1336" y="942" text-anchor="end" fill="#292524" font-family="Georgia, serif" font-size="18" letter-spacing="2" opacity="0.72">ATELIER KEMANG · JAKARTA</text>
+</svg>
