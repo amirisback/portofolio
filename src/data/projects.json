@@ -15,7 +15,7 @@
     "featured": true,
     "heroImage": {
       "id": "img-rt-1",
-      "src": "/images/project-dharmawangsa.svg",
+      "src": "/images/project-dharmawangsa.webp",
       "alt": "Fasad beton ekspos dan kisi kayu jati Rumah Teduh Dharmawangsa menghadap kolam refleksi",
       "caption": "Fasad timur dengan kantilever peneduh matahari pagi dan kolam refleksi dangkal.",
       "phase": "Sesudah",
@@ -60,7 +60,7 @@
     "gallery": [
       {
         "id": "img-rt-1",
-        "src": "/images/project-dharmawangsa.svg",
+        "src": "/images/project-dharmawangsa.webp",
         "alt": "Fasad Rumah Teduh Dharmawangsa menghadap kolam refleksi",
         "caption": "Fasad utama dengan bayangan kisi kayu ulin pada pukul 09.30 WIB.",
         "phase": "Sesudah",
@@ -68,7 +68,7 @@
       },
       {
         "id": "img-rt-2",
-        "src": "/images/gallery-courtyard.svg",
+        "src": "/images/gallery-courtyard.webp",
         "alt": "Halaman dalam dan tangga batu terapung",
         "caption": "Poros taman tengah yang menghubungkan ruang keluarga dan paviliun orang tua.",
         "phase": "Detail",
@@ -76,7 +76,7 @@
       },
       {
         "id": "img-rt-3",
-        "src": "/images/gallery-material.svg",
+        "src": "/images/gallery-material.webp",
         "alt": "Studi material travertine, kuningan sikat, dan kayu jati",
         "caption": "Palet material taktil: plester kapur hangat, perunggu tua, dan serat jati alami.",
         "phase": "Proses",
@@ -112,7 +112,7 @@
     "featured": true,
     "heroImage": {
       "id": "img-sv-1",
-      "src": "/images/project-svara.svg",
+      "src": "/images/project-svara.webp",
       "alt": "Interior Paviliun Kopi Svara dengan bar panjang batu kapur dan bukaan lengkung",
       "caption": "Bar seduh monolitik sepanjang 7 meter di bawah bukaan cahaya zenithal.",
       "phase": "Sesudah",
@@ -151,7 +151,7 @@
     "gallery": [
       {
         "id": "img-sv-1",
-        "src": "/images/project-svara.svg",
+        "src": "/images/project-svara.webp",
         "alt": "Ruang bar utama Paviliun Kopi Svara",
         "caption": "Poros utama bar seduh dengan cahaya sore yang memantul pada dinding plester.",
         "phase": "Sesudah",
@@ -159,7 +159,7 @@
       },
       {
         "id": "img-sv-2",
-        "src": "/images/gallery-material.svg",
+        "src": "/images/gallery-material.webp",
         "alt": "Detail sambungan kayu dan bata terakota",
         "caption": "Pertemuan finishing dinding terakota dan meja kayu sungkai solid.",
         "phase": "Detail",
@@ -203,7 +203,7 @@
     "featured": true,
     "heroImage": {
       "id": "img-vk-1",
-      "src": "/images/project-kaldera.svg",
+      "src": "/images/project-kaldera.webp",
       "alt": "Paviliun Vila Kaldera Ubud di atas lereng lembah dengan kolam tak bertepi",
       "caption": "Paviliun utama mengambang ringan di tepi kontur lembah Sungai Ayung.",
       "phase": "Sesudah",
@@ -242,7 +242,7 @@
     "gallery": [
       {
         "id": "img-vk-1",
-        "src": "/images/project-kaldera.svg",
+        "src": "/images/project-kaldera.webp",
         "alt": "Panorama kolam dan paviliun Vila Kaldera Ubud",
         "caption": "Garis cakrawala kolam menyatu dengan siluet lembah saat kabut pagi turun.",
         "phase": "Sesudah",
@@ -250,7 +250,7 @@
       },
       {
         "id": "img-vk-2",
-        "src": "/images/gallery-courtyard.svg",
+        "src": "/images/gallery-courtyard.webp",
         "alt": "Koridor terbuka menuju suite timur",
         "caption": "Langkah batu alam di sela bayangan daun palem menuju paviliun timur.",
         "phase": "Detail",
@@ -286,7 +286,7 @@
     "featured": true,
     "heroImage": {
       "id": "img-gl-1",
-      "src": "/images/project-loka.svg",
+      "src": "/images/project-loka.webp",
       "alt": "Ruang pamer Galeri Seni Loka dengan langit-langit tinggi dan dinding kapur putih",
       "caption": "Ruang pamer utama dengan jalur cahaya museum dan lantai teraso restorasi.",
       "phase": "Sesudah",
@@ -325,7 +325,7 @@
     "gallery": [
       {
         "id": "img-gl-1",
-        "src": "/images/project-loka.svg",
+        "src": "/images/project-loka.webp",
         "alt": "Ruang galeri utama Loka",
         "caption": "Transisi ruang pamer barat ke taman patung dengan pintu pivot tinggi.",
         "phase": "Sesudah",
@@ -369,7 +369,7 @@
     "featured": false,
     "heroImage": {
       "id": "img-sl-1",
-      "src": "/images/project-senopati.svg",
+      "src": "/images/project-senopati.webp",
       "alt": "Ruang duduk Apartemen Senopati Loft dengan panel kayu vertikal dan meja travertine",
       "caption": "Dinding penyimpanan tersembunyi sepanjang 8 meter menjaga ketenangan garis visual.",
       "phase": "Sesudah",
@@ -407,7 +407,7 @@
     "gallery": [
       {
         "id": "img-sl-1",
-        "src": "/images/project-senopati.svg",
+        "src": "/images/project-senopati.webp",
         "alt": "Interior ruang tamu Apartemen Senopati Loft",
         "caption": "Keseimbangan tekstur wol, travertine, dan cahaya sore dari barat.",
         "phase": "Sesudah",
@@ -415,7 +415,7 @@
       },
       {
         "id": "img-sl-2",
-        "src": "/images/gallery-material.svg",
+        "src": "/images/gallery-material.webp",
         "alt": "Palet material walnut dan kuningan",
         "caption": "Kombinasi kuningan sikat, batu kapur, dan kayu walnut matte.",
         "phase": "Detail",
@@ -451,7 +451,7 @@
     "featured": false,
     "heroImage": {
       "id": "img-ts-1",
-      "src": "/images/project-sanur.svg",
+      "src": "/images/project-sanur.webp",
       "alt": "Deretan beranda lengkung Boutique Resort Teluk Sanur menghadap laut pagi",
       "caption": "Ritme beranda lengkung meredam silau pantulan air laut sekaligus membingkai matahari terbit.",
       "phase": "Sesudah",
@@ -489,7 +489,7 @@
     "gallery": [
       {
         "id": "img-ts-1",
-        "src": "/images/project-sanur.svg",
+        "src": "/images/project-sanur.webp",
         "alt": "Fasad lengkung Resort Teluk Sanur",
         "caption": "Permainan bayangan matahari pagi di sepanjang lorong penghubung suite.",
         "phase": "Sesudah",
@@ -497,7 +497,7 @@
       },
       {
         "id": "img-ts-2",
-        "src": "/images/gallery-courtyard.svg",
+        "src": "/images/gallery-courtyard.webp",
         "alt": "Taman tengah dan kolam air tenang",
         "caption": "Kolam penyangga iklim mikro di area penerima tamu.",
         "phase": "Detail",

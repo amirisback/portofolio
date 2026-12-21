@@ -40,7 +40,7 @@ export default async function TentangPage() {
           <div className="lg:col-span-5">
             <div className="relative aspect-[7/5] w-full overflow-hidden border border-border bg-secondary">
               <Image
-                src="/images/studio-atelier.svg"
+                src="/images/studio-atelier.webp"
                 alt="Ruang kerja studio arsitektur RuangNara dengan maket kayu dan cahaya pagi"
                 fill
                 priority

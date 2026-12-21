@@ -60,7 +60,7 @@ export default async function Home() {
             <figure className="relative overflow-hidden border border-border bg-secondary">
               <div className="relative aspect-[16/10] w-full">
                 <Image
-                  src="/images/hero-pavilion.svg"
+                  src="/images/hero-pavilion.webp"
                   alt="Paviliun beton ekspos dan kolam refleksi karya RuangNara Studio"
                   fill
                   priority
